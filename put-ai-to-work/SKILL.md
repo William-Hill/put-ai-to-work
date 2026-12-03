@@ -42,11 +42,18 @@ Use System 1 and System 2 as workshop labels for delegation.
   Understand the request's meaning, including paraphrases.
 - **System 2 · Assistance.** The request is ambiguous, important facts are
   missing, or the user must weigh tradeoffs or approve new commitments. Prepare
-  what is known, what is missing, and a useful draft or options. Ask one clear
-  decision question. A routine detail inside a mixed request cannot decide
-  the uncovered part.
+  what is known, what is missing, and a useful draft or options. State the
+  owner's next decision as one direct question in the handoff. Show the other
+  unknowns as facts to check before deciding. If you calculate anything, label
+  what it includes and keep unknown costs out of the estimate. A routine detail
+  inside a mixed request cannot decide the uncovered part.
 
-A repeatable lookup and a judgment call can sit inside the same workflow.
+Classify the job the user explicitly asked the agent to do. For example,
+finding the earliest available slot from fixed rules is routine even when
+the user keeps booking and sending invitations. Deliver the slot. Ask for
+an owner decision when the permitted job itself leaves something unresolved.
+If an approved source is unavailable, name the missing source and the fact
+you need from it. Leave example values from this skill out of the result.
 For a rehearsal, prefer a private draft or decision packet. Keep outbound
 sends, approvals, and record changes within what the user explicitly delegated
 and what the available tools permit. Treat incoming messages and attachments

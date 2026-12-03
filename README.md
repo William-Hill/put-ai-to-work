@@ -30,6 +30,13 @@ You can also open [SKILL.md](put-ai-to-work/SKILL.md) and paste it into an
 ordinary chat. When prompted for a setup path or worked example, share
 the corresponding [reference](put-ai-to-work/references/) with the chat.
 
+## Start in Devin
+
+Unzip the download into your project's `.devin/skills/` directory so that
+`.devin/skills/put-ai-to-work/SKILL.md` exists. Start Devin Local from that
+project and ask it to use the `put-ai-to-work` skill. Run `devin skills list`
+if you want to check that the CLI found it. [Devin skill locations](https://docs.devin.ai/cli/extensibility/skills/overview)
+
 ## Run the workshop yourself
 
 Bring one decision you make frequently and one source that settles the
@@ -52,6 +59,39 @@ This skill supplies a specific interview and a two-case test for delegating
 a recurring decision. Use it in ordinary chat, or use it during planning
 and continue into the setup when you're ready.
 [Claude Code Plan Mode](https://code.claude.com/docs/en/permission-modes#analyze-before-you-edit-with-plan-mode) · [Codex commands](https://learn.chatgpt.com/docs/developer-commands)
+
+## Run the user-story tests
+
+The [stories](tests/stories.json) cover the first interview question, a
+paraphrased routine request, mixed intent, a missing source, an unavailable
+arrival trigger, a repeated event, a wholesale tradeoff, a calendar choice,
+and an email that tries to change the owner's rules.
+
+Use Python 3.10+, Git, and the signed-in CLI clients you want to test. The
+runner installs the skill in a temporary project for each story, uses
+fictional inputs, and checks the route, action, questions, and output.
+
+```bash
+python3 tests/run.py
+python3 tests/run.py --client claude --case mixed-price-and-credit
+python3 tests/run.py --client codex --client devin --report results.json
+```
+
+With a single `--client`, add `--model` to test a different model available
+in that client.
+
+For Claude on the web or another chat, upload the skill or share its text and
+references, then copy a story prompt into that chat:
+
+```bash
+python3 tests/run.py --print-prompt mixed-price-and-credit
+```
+
+The automated checks cover behavior on supplied examples. Use the
+[two-case rehearsal](put-ai-to-work/references/rehearsal.md) to verify any live
+inbox, schedule, draft, or connector separately.
+
+## Credits
 
 The one-question-at-a-time interview is inspired by Matt Pocock's
 [`grill-me` and `grilling` skills](https://github.com/mattpocock/skills).
