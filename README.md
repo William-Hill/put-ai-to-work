@@ -5,7 +5,15 @@ one task from a real day at work. The skill interviews you, helps you build
 the assignment, sets it up using the host's available tools, and helps you
 verify that it ran.
 
-**[Download the skill ZIP](downloads/put-ai-to-work.zip?raw=true)**
+**[Download the skill ZIP](downloads/put-ai-to-work.zip?raw=true)** · **[Open the copy-paste prompt](https://raw.githubusercontent.com/William-Hill/put-ai-to-work/main/start-here.txt)**
+
+## Start in any AI tool
+
+Open the plain-text prompt above, copy all of it, and paste it into Claude,
+Codex, Cursor, Devin, or your preferred agent. You don't need to clone this
+repository or sign in to GitHub. The prompt asks your tool to install the skill
+if it can, or guide you through the same interview in chat. The workflow uses
+the source and trigger your tool supports.
 
 ## Start in Claude
 
