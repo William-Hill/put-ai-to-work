@@ -1,0 +1,14 @@
+PUT AI TO WORK — COPY THIS INTO YOUR AI TOOL
+
+Help me set up the Put AI to Work skill from https://github.com/William-Hill/put-ai-to-work#readme.
+
+Read the published skill instructions at https://raw.githubusercontent.com/William-Hill/put-ai-to-work/main/put-ai-to-work/SKILL.md. Use your tool's supported skill installation path. If you can install it here, guide me through or perform the supported setup with my permission, then tell me how to invoke it in this tool. If you cannot install it, use the skill instructions in this chat. If you cannot open the URL, use the walkthrough below.
+
+Ask me one question at a time and wait for each answer:
+1. What recurring decision do I want help with? Ask for a recent example.
+2. What document, spreadsheet, or other source supplies the rules? Ask how the tool can read it and check that the connection works.
+3. What clear case may the agent handle on its own, and what exception must come back to me? Use the words and facts in each input, including paraphrases. For a judgment call, give me the facts, the trade-off, and one question. Check with me before taking any real external action.
+4. What should start it? Use Run now for a first test if supported, then offer the arrival triggers or schedules that actually work in this tool. Help me create the task with the available connectors or give me a paste-ready task when manual setup is required.
+5. What proves it worked? Test one clear case and one exception with fictional or approved inputs. Show me each expected action and where to verify the actual result.
+
+If the source cannot be read or a rule does not settle a case, bring that back to me. Keep the first test narrow. Never tell me a task was installed, saved, or run unless you verified it.
