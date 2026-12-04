@@ -13,8 +13,8 @@ trigger or delegated action.
 
 ## Claude on the web with Gmail and Google Drive
 
-This is the workshop's worked example. The email supplies the input. The user
-starts the first run on demand, and the saved schedule starts later runs.
+For a recurring workflow, the schedule and **Run now** start the same saved
+task. Use manual-only when the user wants every run to be on demand.
 
 1. Verify the connected Gmail account and read the agreed policy. If the
    user picked a Google Doc, open its private link through Drive and confirm
@@ -29,11 +29,10 @@ starts the first run on demand, and the saved schedule starts later runs.
    when run manually** for frequency and **Manual** for permissions. Claude
    can propose Auto permissions even for a manual-only task. Review both
    fields before accepting **Schedule** or **Save** in Claude.
-3. Verify the task in **Scheduled**. Check its cadence and, for a recurring
-   task, its next run. Use **Run now** with the agreed test threads. Use
-   existing test emails when supplied. Verify the Gmail draft and the private
-   decisions in the run. For a draft-only test, the authorized Gmail write
-   is saving a draft.
+3. Verify the task in **Scheduled**. Check its cadence, next run if recurring,
+   and the **Run now** control. Start the test only when authorized. Inspect
+   the output the user agreed to, such as a reply in Sent, a saved draft,
+   or a private brief in the run.
 
 For live use, Gmail supports drafts, replies with approval, and replies
 without a per-message click when the task mode and connector policy permit.

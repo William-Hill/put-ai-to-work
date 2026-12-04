@@ -1,4 +1,4 @@
-# Two-case rehearsal
+# Worked rehearsal
 
 Fill one brief before configuring the workflow.
 
@@ -6,10 +6,10 @@ Fill one brief before configuring the workflow.
 | --- | --- |
 | Recurring decision | What comes in, what decision repeats, and who owns it |
 | Approved source | One specific file or system, plus the facts it settles |
-| Start | An event, a schedule, or a manual run |
+| Start | The schedule or event, if any, plus how to run it by hand |
 | System 1-inspired | The routine action the user is willing to delegate |
 | System 2 | The stop rule, what the agent brings back, and who decides |
-| Proof | One ordinary case, one mixed or uncertain case, and where to inspect each result |
+| Proof | The user's test input, expected result, and where to inspect it |
 
 ## Nia's fictional example
 

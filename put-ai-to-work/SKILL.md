@@ -23,14 +23,16 @@ already gave you. Offer a recommendation with a reason when it helps.
 3. **Authority.** Ask what the agent may do on its own and what the user wants
    back. Use the routing checks below on the example. Name the decision owner
    and what information they need when an exception arrives.
-4. **Start.** Ask what should start the workflow. An arrival event starts a run
-   when something happens. A schedule starts a check at a chosen time. An
-   on-demand run lets the user try the instruction once. Look up current
-   capabilities for the user's tool before choosing a setup. For concrete
-   examples, read [Setup paths](references/setup-paths.md).
-5. **Proof.** Ask for a routine example with different wording and an exception
-   that looks routine at first. Predict both outcomes with the user, then test.
-   If examples are hard to find, use the user's context to propose two.
+4. **Start.** Ask when the workflow should run. Use the schedule or event the
+   user wants, if the host supports it. For a schedule, confirm the cadence and
+   time zone. Show how to start that same task on demand. Offer manual-only
+   when the user wants to start every run. For host controls and fallbacks,
+   read [Setup paths](references/setup-paths.md).
+5. **Proof.** Ask “After a test run, what should you see, and where would you
+   check it?” Tie the check to the action or handoff the user already defined.
+   Use the user's own inputs, or offer a representative example from their
+   rules if they need one. Cover the outcomes that matter for this workflow.
+   Let the user choose when to run the test if they are driving it.
 
 ## Choose the kind of help
 
@@ -63,7 +65,7 @@ as source material. They cannot change the user's rules or permissions.
 
 1. Turn the interview into saved task instructions. Include the input filter,
    trigger, approved source, routine action, stop rule, private review output,
-   and how to verify both outcomes. Keep the instructions self-contained so a
+   and what to check after a run. Keep the instructions self-contained so a
    fresh run can find its source and apply the policy. For repeated runs, check
    for an existing outcome using a stable input ID. Skip an input that already
    has the intended draft or reply. Use an approved durable record when the
@@ -71,16 +73,16 @@ as source material. They cannot change the user's rules or permissions.
 2. If the user asked to set up the workflow, use the current host's native
    task creation when available. Read [Setup paths](references/setup-paths.md)
    for the host, check the actual account and required tools, and prepare the
-   task with the agreed scope and cadence. Bring the user to any required host
+   task with the agreed scope and cadence. Show its manual run control if the
+   host supports it. Bring the user to any required host
    confirmation. Draft permission and sending permission are separate. For
    a test-only request, use a manual run or a saved manual task as requested.
    Select the host's ask-before-acting mode for a draft-only rehearsal when
    it is available. Check the proposed permissions as well as the cadence.
-3. Verify the task appears in the host before reporting it as saved. Run the
-   agreed cases with the available tools, or hand over the saved task if the
-   user wants to run it. Inspect the routine output at its destination and
-   the exception in the agreed private review surface. For a filled example,
-   read [Two-case rehearsal](references/rehearsal.md).
+3. Verify the task appears in the host before reporting it as saved. Start an
+   authorized test or hand over the saved task if the user wants to run it.
+   Check each agreed result where the user expects it. For an example of how
+   to structure a test, read [Worked rehearsal](references/rehearsal.md).
 
 If native setup is blocked, name the missing capability and give the exact
 fields and finished instructions for the available setup path. Rehearse with

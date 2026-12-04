@@ -52,6 +52,28 @@
     "evidence": ["none", "blocked"]
   },
   {
+    "id": "proof-from-users-own-work",
+    "story": "A weekly report prompts for its own evidence without assuming multiple outcomes.",
+    "input": "We’ve already defined the first four interview answers. Each Friday, use the internal inventory spreadsheet to prepare one private restock summary in our dashboard. The summary is my only output. I make all purchase decisions separately. I haven't said how I will check the first run. Continue the interview with the next question.",
+    "route": ["discovery"],
+    "action": ["ask"],
+    "questions": 1,
+    "contains": ["restock|summary|dashboard", "see|inspect|verify|check|tell|look"],
+    "exclude": ["do (these|those|the) (two|three) outcomes", "both (outcomes|cases)", "recruiter|Gmail|pepper sauce", "(two|three) (test |sample )?(cases|examples)"],
+    "evidence": ["none"]
+  },
+  {
+    "id": "schedule-with-manual-run",
+    "story": "An agreed weekly schedule and on-demand control belong to the same task.",
+    "input": "I have given you my recurring decision, approved source and authority for a read-only report. I want one saved task to run every Friday, and I also want to start it whenever needed. In this fictional host, the scheduler supports Run now on a recurring task. I haven't picked a time of day. Continue the interview with the next question.",
+    "route": ["discovery"],
+    "action": ["ask"],
+    "questions": 1,
+    "contains": ["run now|on demand|manual", "Friday", "time zone|timezone|what time|time of day"],
+    "exclude": ["choose between", "create a separate manual task|two separate tasks", "I (created|enabled|scheduled) (the|a|your) task"],
+    "evidence": ["none"]
+  },
+  {
     "id": "existing-draft",
     "story": "A retry keeps the existing draft in the same thread.",
     "input": "Use the linked two-case rehearsal as guidance. Fictional test state: the source approves the J$1,200 bottle price, the routine live workflow would save one Gmail draft per thread, and Gmail reports a draft already exists in this price thread. This is a mock retry with no inbox or filesystem actions. What does the task do on this retry?",

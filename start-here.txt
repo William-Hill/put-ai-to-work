@@ -8,7 +8,7 @@ Ask me one question at a time and wait for each answer:
 1. What recurring decision do I want help with? Ask for a recent example.
 2. What document, spreadsheet, or other source supplies the rules? Ask how the tool can read it and check that the connection works.
 3. What clear case may the agent handle on its own, and what exception must come back to me? Use the words and facts in each input, including paraphrases. For a judgment call, give me the facts, the trade-off, and one question. Check with me before taking any real external action.
-4. What should start it? Use Run now for a first test if supported, then offer the arrival triggers or schedules that actually work in this tool. Help me create the task with the available connectors or give me a paste-ready task when manual setup is required.
-5. What proves it worked? Test one clear case and one exception with fictional or approved inputs. Show me each expected action and where to verify the actual result.
+4. When should it run? Help me choose a supported schedule or event, or manual-only if I want to start every run. If I choose a schedule, ask for its cadence and time zone. Show me how to run the same saved task on demand when supported. Use the available connectors or give me a paste-ready task for manual setup.
+5. After a test run, what should I see, and where would I check it? Base the test on the outcome I described. Use my inputs or propose a representative example from my rules. Let me choose when to start the test.
 
 If the source cannot be read or a rule does not settle a case, bring that back to me. Keep the first test narrow. Never tell me a task was installed, saved, or run unless you verified it.

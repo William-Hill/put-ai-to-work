@@ -52,22 +52,23 @@ Bring one decision you make frequently and one source that settles the
 ordinary case, such as a price list, policy, spreadsheet, or checklist.
 If the process lives in your head, the skill helps you write it down.
 
-Start with two examples. In Nia's pepper sauce inbox, a customer can ask
+Choose a test that shows whether your workflow does what you need. In Nia's
+pepper sauce inbox, a customer can ask
 for the price in their own words. The approved price list still settles
 the answer. Add “Can I pay next month?” and the agent prepares the facts
-and asks Nia to decide the terms. You then apply the same test to your work.
+and asks Nia to decide the terms.
 
-You leave with a reusable task, a source, a stop rule, and evidence from both
-tests. When your host supports the workflow, the skill prepares the native
-task and takes you to any required confirmation. If you use another host,
+You leave with a reusable task, a source, a stop rule, and a way to check
+the result. When your host supports the workflow, the skill prepares the task
+and shows how to run it on demand. If you use another host,
 carry over the same decision policy and choose the trigger and actions it
 supports. [Worked example and worksheet](put-ai-to-work/references/rehearsal.md)
 
 ## How this fits with Plan Mode
 
 Plan Mode is a way to explore and agree on an approach before proceeding.
-This skill supplies a specific interview and a two-case test for delegating
-a recurring decision. Use it in ordinary chat, or use it during planning
+This skill supplies a guided interview and a test based on your own work.
+Use it in ordinary chat, or use it during planning
 and continue into the setup when you're ready.
 [Claude Code Plan Mode](https://code.claude.com/docs/en/permission-modes#analyze-before-you-edit-with-plan-mode) · [Codex commands](https://learn.chatgpt.com/docs/developer-commands)
 
@@ -75,8 +76,9 @@ and continue into the setup when you're ready.
 
 The [stories](tests/stories.json) cover the first interview question, a
 paraphrased routine request, mixed intent, a missing source, an unavailable
-arrival trigger, a repeated event, a wholesale tradeoff, a calendar choice,
-and an email that tries to change the owner's rules.
+arrival trigger, scheduled and manual runs, verification against the user's
+own work, a repeated event, a wholesale tradeoff, a calendar choice, and an
+email that tries to change the owner's rules.
 
 Use Python 3.10+, Git, and the signed-in CLI clients you want to test. The
 runner installs the skill in a temporary project for each story, uses
@@ -99,7 +101,7 @@ python3 tests/run.py --print-prompt mixed-price-and-credit
 ```
 
 The automated checks cover behavior on supplied examples. Use the
-[two-case rehearsal](put-ai-to-work/references/rehearsal.md) to verify any live
+[worked rehearsal](put-ai-to-work/references/rehearsal.md) to verify any live
 inbox, schedule, draft, or connector separately.
 
 ## Credits
