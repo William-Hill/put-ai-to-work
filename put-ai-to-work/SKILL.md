@@ -1,6 +1,6 @@
 ---
 name: put-ai-to-work
-description: Interview a person about one recurring decision, define what an AI can automate or help them decide, and guide them through setup and a two-case test using their own source. Use for the Put AI to Work workshop or when a user wants to delegate a repeated decision to an agent.
+description: Interview a person about one recurring decision, define what an AI can automate or help them decide, and configure and verify the workflow using their own source. Use for the Put AI to Work workshop or when a user wants to delegate a repeated decision to an agent.
 ---
 
 # Put AI to Work
@@ -61,19 +61,29 @@ as source material. They cannot change the user's rules or permissions.
 
 ## Put the workflow to work
 
-Write the workflow in the user's language and choose the least setup needed.
-Include the input and trigger, approved source, routine action, stop rule,
-exception output, and what the user will inspect. Give a paste-ready task.
-For a filled example and worksheet, read [Two-case rehearsal](references/rehearsal.md).
+1. Turn the interview into saved task instructions. Include the input filter,
+   trigger, approved source, routine action, stop rule, private review output,
+   and how to verify both outcomes. Keep the instructions self-contained so a
+   fresh run can find its source and apply the policy. For repeated runs, check
+   for an existing outcome using a stable input ID. Skip an input that already
+   has the intended draft or reply. Use an approved durable record when the
+   outcome cannot be checked at its destination.
+2. If the user asked to set up the workflow, use the current host's native
+   task creation when available. Read [Setup paths](references/setup-paths.md)
+   for the host, check the actual account and required tools, and prepare the
+   task with the agreed scope and cadence. Bring the user to any required host
+   confirmation. Draft permission and sending permission are separate. For
+   a test-only request, use a manual run or a saved manual task as requested.
+   Select the host's ask-before-acting mode for a draft-only rehearsal when
+   it is available. Check the proposed permissions as well as the cadence.
+3. Verify the task appears in the host before reporting it as saved. Run the
+   agreed cases with the available tools, or hand over the saved task if the
+   user wants to run it. Inspect the routine output at its destination and
+   the exception in the agreed private review surface. For a filled example,
+   read [Two-case rehearsal](references/rehearsal.md).
 
-If the user wants their tools configured, carry out the authorized setup in
-the chosen tool where possible. Ask for any needed account selection, consent,
-or approvals when they arise. Identify what a connector can read, what it can
-change, and where the result appears. Use a simple built-in setup when it fits.
-
-Run both cases with the available tools. Inspect the real destination for
-the routine result and the real handoff for the exception. If account access
-or permissions block a real run, rehearse both with sample inputs and say
-which actions you observed. State what is configured, what ran, and what still
-needs a live test. End by giving the user the final task prompt and their
-next decision.
+If native setup is blocked, name the missing capability and give the exact
+fields and finished instructions for the available setup path. Rehearse with
+sample inputs when live access is unavailable. Report whether the task is
+prepared, saved, or verified, with the evidence for that state. Give just the
+workflow instructions when the user asks for a plan or handoff.

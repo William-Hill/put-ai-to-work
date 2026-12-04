@@ -2,7 +2,8 @@
 
 A guided exercise for handing one recurring decision to an AI agent. Bring
 one task from a real day at work. The skill interviews you, helps you build
-the assignment, and walks you through testing it.
+the assignment, sets it up using the host's available tools, and helps you
+verify that it ran.
 
 **[Download the skill ZIP](downloads/put-ai-to-work.zip?raw=true)**
 
@@ -13,7 +14,7 @@ the assignment, and walks you through testing it.
    Enable **Create and edit files** under Settings → Capabilities if needed.
 3. Start a chat and paste:
 
-   > Use the Put AI to Work skill. Help me delegate one decision I make over and over.
+   > Use the Put AI to Work skill. Interview me about one recurring decision, then set up and test the workflow in Claude.
 
 Uploading a skill and using scheduled tasks are separate capabilities.
 Availability for scheduled tasks and connectors depends on the account.
@@ -48,9 +49,11 @@ for the price in their own words. The approved price list still settles
 the answer. Add “Can I pay next month?” and the agent prepares the facts
 and asks Nia to decide the terms. You then apply the same test to your work.
 
-You leave with a reusable task prompt, a source, a stop rule, and evidence
-from both tests. If supported, you can set up the task in your own tool and
-check the result there. [Worked example and worksheet](put-ai-to-work/references/rehearsal.md)
+You leave with a reusable task, a source, a stop rule, and evidence from both
+tests. When your host supports the workflow, the skill prepares the native
+task and takes you to any required confirmation. If you use another host,
+carry over the same decision policy and choose the trigger and actions it
+supports. [Worked example and worksheet](put-ai-to-work/references/rehearsal.md)
 
 ## How this fits with Plan Mode
 

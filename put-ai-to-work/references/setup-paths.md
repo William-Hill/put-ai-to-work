@@ -5,28 +5,42 @@ approved action. Check the current official documentation for their plan and
 workspace when the setup depends on a specific feature. Record the source
 location, review destination, and what permission the task needs.
 
+Keep task instructions portable. Map the agreed trigger, source and actions
+onto each host's actual tools. Check whether the host can save the task, run
+the trigger and perform each action independently. If a host lacks one of
+these capabilities, retain the agreed policy and ask before changing the
+trigger or delegated action.
+
 ## Claude on the web with Gmail and Google Drive
 
 This is the workshop's worked example. The email supplies the input. The user
 starts the first run on demand, and the saved schedule starts later runs.
 
-1. Make a Google Doc containing two approved facts or policies and one decision
-   the owner keeps. Copy the private link.
-2. In Claude, connect Gmail and Google Drive under **Customize → Connectors**.
-   In an ordinary chat, ask Claude to open the linked Doc and quote one fact.
-   Confirm that it found the intended account and file.
-3. Open **Scheduled → New task**. Choose **Set up manually** if offered, or ask
-   Claude in chat to create a scheduled task and review the proposed settings.
-   Use the task in [Two-case rehearsal](rehearsal.md), fill in the Doc link,
-   and choose a cadence. Check the saved next run.
-4. Send the two workshop emails to your own test inbox in separate threads.
-   Run the saved task on demand from **Scheduled**. Check Gmail Drafts and the
-   Claude run. Approve only the draft action if the connector prompts.
+1. Verify the connected Gmail account and read the agreed policy. If the
+   user picked a Google Doc, open its private link through Drive and confirm
+   a rule from it. If a connection is missing, direct the user to the exact
+   connector in **Customize → Connectors**, then continue when it is ready.
+2. In unified Claude, start native scheduled task creation in the current
+   conversation using the agreed instructions, cadence and approval mode.
+   In Cowork, use **Scheduled → New task → Create with Claude**. If the creation action is
+   unavailable in the current chat, hand over the exact name, cadence,
+   approval mode and instructions for **Scheduled → New task → Set up
+   manually**. For a draft-only rehearsal, explicitly request both **Only
+   when run manually** for frequency and **Manual** for permissions. Claude
+   can propose Auto permissions even for a manual-only task. Review both
+   fields before accepting **Schedule** or **Save** in Claude.
+3. Verify the task in **Scheduled**. Check its cadence and, for a recurring
+   task, its next run. Use **Run now** with the agreed test threads. Use
+   existing test emails when supplied. Verify the Gmail draft and the private
+   decisions in the run. For a draft-only test, the authorized Gmail write
+   is saving a draft.
 
-Claude's Gmail connector exposes draft creation. An unavailable connector,
-workspace restriction, or ineligible plan may limit the exercise to a chat
-rehearsal. For that path, paste the approved rules and the two fictional
-messages into chat and ask for both outcomes.
+For live use, Gmail supports drafts, replies with approval, and replies
+without a per-message click when the task mode and connector policy permit.
+Use the agreed reply authority and approval mode. If sending is disallowed,
+ask before changing the workflow action to drafting. If the scheduler or
+connector is unavailable, finish a rehearsal with the inputs the user
+provides and identify which live step remains.
 
 [Claude scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork) · [Google Workspace connectors](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors) · [Gmail draft tools](https://claude.com/connectors/gmail)
 
